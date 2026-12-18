@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>找工法｜謙築坊</title>
+<meta name="description" content="從漏水部位開始：屋頂、外牆、衛浴、地下室、水塔與屋面降溫，對應的工法層次與材料。">
+<meta name="theme-color" content="#090c0b">
+<link rel="stylesheet" href="/styles.css?v=4187aab6fa">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="/" aria-label="謙築坊首頁"><img src="/assets/logo.png" alt="謙築坊 QIANZHUFANG" width="1200" height="312"></a>
+    <nav aria-label="主選單"><a href="/systems/" aria-current="page">找工法</a><a href="/materials/">材料</a><a href="/cases/">完工紀錄</a><a href="/3d/">3D 構造</a><a href="/group/">兩家公司</a><a class="cta" href="/contact/">聯絡我們</a></nav>
+  </div>
+  <span class="bar" aria-hidden="true"></span>
+</header>
+<main id="top">
+<section class="pad light" id="finder" aria-labelledby="z-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Start from the problem</p>
+      <h1 class="h-l rv" id="z-h">漏水在哪裡？</h1>
+      <p class="lede rv">每個部位要先確認的事不一樣。左右滑動，找到你的情況。</p>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="施工部位，可左右捲動"></div>
+  <div class="wrap rail-nav"><button class="arrow" type="button" id="rail-prev" aria-label="上一個部位">←</button><button class="arrow" type="button" id="rail-next" aria-label="下一個部位">→</button></div>
+</section><section class="layers dark" id="layers" data-scene="layers" aria-labelledby="ly-h">
+  <div class="ly-stage">
+    <div class="ly-top">
+      <p class="eyebrow">Every layer matters · 五套工法</p>
+      <h2 class="h-m" id="ly-h">防水不是一層塗料，是一套層次。</h2>
+      <div class="ly-tabs" role="tablist" aria-label="工法系統" id="ly-tabs"></div>
+    </div>
+    <div class="ly-body">
+      <div class="ly-text">
+        <code id="ly-code"></code>
+        <ol class="ly-list idle" id="ly-list"></ol>
+        <p class="ly-limit" id="ly-limit"></p>
+      </div>
+      <div class="ly-view" aria-hidden="true"><div class="iso-pos" id="iso-pos"><div class="iso" id="iso"></div></div></div>
+    </div>
+  </div>
+</section><section class="pad dark band" aria-label="聯絡謙築坊">
+  <div class="wrap">
+    <h2 class="h-l rv">找到對應的工法了嗎？</h2>
+    <p class="lede rv">把部位、面積和現況告訴我們，我們依現場條件建議工法與材料。</p>
+    <div class="row center rv">
+      <a class="pill" href="/contact/">填寫洽詢單</a>
+      <a class="pill green" href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">加 LINE 詢問 ↗</a>
+    </div>
+    <p class="fine rv">電話 <a class="link" href="tel:0960770557">0960-770-557</a>　新竹縣新豐鄉康樂路一段 346 號</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><b>謙築坊</b>謙築坊國際建材有限公司<br>新竹縣新豐鄉康樂路一段 346 號<br>統一編號 60395946<br><a href="mailto:greats202511@gmail.com">greats202511@gmail.com</a></div>
+    <div><b>謙廣漆藝工程</b>現場施工<br>新竹縣新豐鄉康樂路一段 346 號<br>統一編號 92549146<br><a href="mailto:qianguang5750@gmail.com">qianguang5750@gmail.com</a><br><a href="https://www.qianguangpaint.com/" target="_blank" rel="noopener">謙廣官網 ↗</a></div>
+    <div>防水材料販售 · 防水系統設計 · 施工機械租賃<br>LINE：<a href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">官方帳號</a>　Instagram：<a href="https://www.instagram.com/q.g_paint/" target="_blank" rel="noopener">@q.g_paint</a><br><a href="/group/">認識兩家公司</a></div>
+    <div>建築與居家圖像為 AI／設計情境示意，非工程實績。工法層次為概念示意，顏色與厚度僅供辨識，不代替施工詳圖；實際材料、配套、厚度與保固條件依核准圖說、契約與產品技術資料為準。<br>© 2026 謙築坊國際建材有限公司</div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="快速選單"><a href="/">首頁</a><a href="/systems/" aria-current="page">工法</a><a href="/materials/">材料</a><a href="/cases/">案例</a><a href="/contact/">聯絡</a></nav>
+<dialog id="dlg" aria-labelledby="d-model">
+  <button class="x" type="button" aria-label="關閉" id="d-close">×</button>
+  <div class="dlg">
+    <div class="pic"><img id="d-img" alt=""></div>
+    <div class="txt">
+      <p class="eyebrow water" id="d-cat"></p>
+      <h3 id="d-model"></h3>
+      <p id="d-name" class="strong"></p>
+      <p id="d-desc"></p>
+      <p class="fine" id="d-uses"></p>
+      <p class="fine">使用前請確認適用基材、厚度、道次、包裝與最新技術資料。產品名稱不構成特定性能或工程適用性保證。</p>
+      <div class="row top"><button class="pill" type="button" id="d-ask">加進洽詢單</button><button class="pill line" type="button" id="d-sys" hidden>看它在工法裡的位置</button></div>
+    </div>
+  </div>
+</dialog>
+<script src="/data.js?v=e6484f603e"></script>
+<script src="/cases.js?v=38e3e0a24e"></script>
+<script src="/app.js?v=d1dc9298f6"></script>
+</body>
+</html>

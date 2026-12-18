@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>聯絡與洽詢｜謙築坊</title>
+<meta name="description" content="填寫洽詢單或加入謙築坊 LINE 官方帳號。">
+<meta name="theme-color" content="#090c0b">
+<link rel="stylesheet" href="/styles.css?v=4187aab6fa">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="/" aria-label="謙築坊首頁"><img src="/assets/logo.png" alt="謙築坊 QIANZHUFANG" width="1200" height="312"></a>
+    <nav aria-label="主選單"><a href="/systems/">找工法</a><a href="/materials/">材料</a><a href="/cases/">完工紀錄</a><a href="/3d/">3D 構造</a><a href="/group/">兩家公司</a><a class="cta" href="/contact/" aria-current="page">聯絡我們</a></nav>
+  </div>
+  <span class="bar" aria-hidden="true"></span>
+</header>
+<main id="top">
+<section class="pad light" id="contact" aria-labelledby="b-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Let’s build what lasts</p>
+      <h1 class="h-l rv" id="b-h">下一個工程，從一份<br>清楚的需求開始。</h1>
+      <p class="lede rv">填好送出，資料會存進謙築坊的收件資料庫，由負責人查看後與你聯絡。送出後可以一鍵把摘要傳到 LINE 接著談。送出不代表已成立報價或排程。</p>
+    </div>
+    <div class="brief">
+      <form method="post" action="#" data-endpoint="" data-static="1" class="sheet rv" id="lead-form" aria-describedby="lead-privacy" novalidate>
+        <fieldset>
+          <legend><span>01</span>怎麼稱呼、怎麼聯絡</legend>
+          <label class="f">稱呼 *<input id="f-name" name="name" required maxlength="60" autocomplete="name" placeholder="方便我們如何稱呼您"></label>
+          <label class="f">需求 *<select id="f-type" name="projectType" required>
+            <option value="工程評估">防水工程評估</option>
+            <option value="材料選購">材料選購</option>
+            <option value="品牌合作">設計／建商合作</option>
+            <option value="機械租賃">施工機械租賃</option>
+            <option value="其他">其他</option>
+          </select></label>
+          <label class="f">聯絡方式 *<select id="f-ctype" name="contactType" required>
+            <option value="phone">電話</option>
+            <option value="line">LINE ID</option>
+            <option value="email">電子郵件</option>
+            <option value="instagram">Instagram 帳號</option>
+          </select></label>
+          <label class="f"><span><span id="contact-value-label">電話號碼</span> *</span><input id="f-contact" name="contactValue" required maxlength="160" type="text" inputmode="tel" autocomplete="tel" placeholder="方便聯繫的電話號碼"></label>
+        </fieldset>
+        <fieldset>
+          <legend><span>02</span>位置與現況</legend>
+          <label class="f">施工部位<select id="f-space" name="space"></select></label>
+          <label class="f">所在地區（選填）<input id="f-city" name="city" maxlength="12" placeholder="例如 竹北" autocomplete="off"></label>
+          <label class="f">約略面積（選填）<input id="f-area" name="area" maxlength="40" placeholder="例如 30 坪 或 100 m²" autocomplete="off"></label>
+          <label class="f">想了解的材料（選填）<input id="f-product" name="product" maxlength="80" placeholder="例如 KS-929C" autocomplete="off"></label>
+          <label class="f wide">現況說明 *<textarea id="f-desc" name="details" rows="5" required maxlength="1200" placeholder="例如：下雨後頂樓天花板滲水，之前做過一次 PU。照片可以之後在 LINE 補。"></textarea></label>
+        </fieldset>
+        <fieldset>
+          <legend><span>03</span>確認與送出</legend>
+          <div class="trap" aria-hidden="true"><label>網站<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <p id="lead-privacy" class="fine wide">資料使用說明：稱呼、聯絡方式與需求只供謙築坊負責人查看及處理本次洽詢，儲存於謙築坊負責人的 Google 試算表（不公開），並以電子郵件通知謙築坊負責人；不會提供給其他人或用於行銷。請勿填寫身分證、金融或其他敏感資訊。如需查詢、更正或刪除，請透過 LINE 官方帳號聯繫並提供收件編號。</p>
+          <label class="consent wide"><input name="consent" type="checkbox" required><span>我已閱讀資料使用說明，同意將上述資料交予謙築坊處理本次洽詢。*</span></label>
+          <div class="row wide">
+            <button class="pill" type="submit" id="lead-submit" disabled>送出洽詢</button>
+            <a class="pill line" href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">改用 LINE 聯絡 ↗</a>
+          </div>
+          <p id="lead-status" class="lead-status wide" role="status" aria-live="polite" tabindex="-1"></p>
+          <div class="line-follow wide" id="lead-line-box" hidden>
+            <a class="pill green" id="lead-line" href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">用 LINE 把這筆洽詢傳給我們</a>
+            <p class="fine">會開啟謙築坊 LINE 官方帳號，訊息已幫你填好（不含你的聯絡方式），按傳送就能直接在 LINE 上談、補照片。</p>
+          </div>
+          <noscript><p class="fine wide">線上收件需要 JavaScript。也可以直接加 LINE 官方帳號聯絡。</p></noscript>
+        </fieldset>
+      </form>
+      <aside class="preview rv d1" aria-labelledby="pv-title">
+        <h3 id="pv-title">直接在 LINE 上談</h3>
+        <p class="fine">加入謙築坊 LINE 官方帳號，傳照片討論需求。<span class="desk-only">電腦上可用手機掃描 QR code。</span></p>
+        <div class="qr"><img src="/assets/line-qr.png" alt="謙築坊 LINE 官方帳號 QR code" width="540" height="540" loading="lazy"></div>
+        <div class="row"><a class="pill green" href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">加入 LINE 官方帳號 ↗</a></div>
+        <dl class="contact">
+          <div><dt>公司</dt><dd>謙築坊國際建材有限公司</dd></div>
+          <div><dt>地址</dt><dd>新竹縣新豐鄉康樂路一段 346 號</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0960770557">0960-770-557</a></dd></div>
+          <div><dt>統編</dt><dd>60395946</dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/q.g_paint/" target="_blank" rel="noopener">@q.g_paint ↗</a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><b>謙築坊</b>謙築坊國際建材有限公司<br>新竹縣新豐鄉康樂路一段 346 號<br>統一編號 60395946<br><a href="mailto:greats202511@gmail.com">greats202511@gmail.com</a></div>
+    <div><b>謙廣漆藝工程</b>現場施工<br>新竹縣新豐鄉康樂路一段 346 號<br>統一編號 92549146<br><a href="mailto:qianguang5750@gmail.com">qianguang5750@gmail.com</a><br><a href="https://www.qianguangpaint.com/" target="_blank" rel="noopener">謙廣官網 ↗</a></div>
+    <div>防水材料販售 · 防水系統設計 · 施工機械租賃<br>LINE：<a href="https://lin.ee/BayoKLJ" target="_blank" rel="noopener">官方帳號</a>　Instagram：<a href="https://www.instagram.com/q.g_paint/" target="_blank" rel="noopener">@q.g_paint</a><br><a href="/group/">認識兩家公司</a></div>
+    <div>建築與居家圖像為 AI／設計情境示意，非工程實績。工法層次為概念示意，顏色與厚度僅供辨識，不代替施工詳圖；實際材料、配套、厚度與保固條件依核准圖說、契約與產品技術資料為準。<br>© 2026 謙築坊國際建材有限公司</div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="快速選單"><a href="/">首頁</a><a href="/systems/">工法</a><a href="/materials/">材料</a><a href="/cases/">案例</a><a href="/contact/" aria-current="page">聯絡</a></nav>
+
+<script src="/data.js?v=e6484f603e"></script>
+<script src="/cases.js?v=38e3e0a24e"></script>
+<script src="/app.js?v=d1dc9298f6"></script>
+<script src="/lead.js?v=59b893a142"></script>
+</body>
+</html>
