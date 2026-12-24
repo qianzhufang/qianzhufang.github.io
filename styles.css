@@ -537,3 +537,28 @@ footer a{color:#dfe5e2}
 .mtable td.mono{font-family:var(--display);font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
 .mtable td b{font-weight:600}
 @media (max-width:820px){.faq{grid-template-columns:1fr}.qa{padding:18px}}
+
+/* 單一材料介紹頁 */
+.pd{padding-top:calc(var(--nav) + clamp(28px,5vw,56px))}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:clamp(20px,3vw,36px)}
+.crumb a{color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.crumb b{color:var(--ink);font-weight:600}
+.pd-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;margin-bottom:clamp(36px,6vw,72px)}
+.pd-copy{display:flex;flex-direction:column;gap:18px}
+.pd-copy .row{flex-wrap:wrap}
+.pd-shot{margin:0;background:var(--black);border-radius:var(--r);padding:clamp(20px,4vw,40px);display:flex;justify-content:center}
+.pd-shot img{max-height:min(56svh,460px);width:auto;height:auto;max-width:100%}
+.pd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pd-grid .qa h2,.pd-h2{font:600 1.25rem/1.4 var(--body);color:var(--ink);margin:0 0 12px}
+.pd-h2{margin-top:clamp(36px,5vw,56px)}
+.pd-list,.pd-steps{margin:0;padding-left:1.3em;font-size:15px;line-height:1.85;color:var(--ink)}
+.pd-list li+li,.pd-steps li+li{margin-top:4px}
+.pd-steps{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 24px 24px 3em}
+.mtable.pd-spec{min-width:0}
+.mtable.pd-spec th{width:9em;font:600 14px/1.6 var(--body);letter-spacing:0;color:var(--mute);border-bottom:1px solid var(--line);vertical-align:top}
+.mtable.pd-spec tr:last-child th{border-bottom:0}
+.mtable a.link,.pd .fine a.link{text-decoration:underline;text-underline-offset:3px}
+.pd-more{flex-wrap:wrap;margin-top:16px}
+.pd-more .pill.ghost{background:var(--card);border-color:var(--line);color:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none;font-size:14px}
+.pd-more .pill.ghost:hover{background:var(--ink);color:#fff}
+@media (max-width:820px){.pd-top{grid-template-columns:1fr}.pd-shot{order:-1}.pd-shot img{max-height:260px}.pd-grid{grid-template-columns:1fr}.pd-steps{padding:18px 18px 18px 2.4em}}
