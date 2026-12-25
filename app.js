@@ -55,7 +55,7 @@ let goSystem=id=>{location.href='/systems/#'+id};
 /* 材料說明視窗（找工法、材料兩頁共用） */
 const dlg=$('#dlg');let cur=null;
 function openP(p){if(!dlg){location.href='/materials/';return}cur=p;$('#d-img').src=img(p);$('#d-img').alt=p.m+' 產品包裝';$('#d-cat').textContent=p.c;$('#d-model').textContent=p.m;$('#d-name').textContent=p.n;$('#d-desc').textContent=p.d;
-  const u=usedIn[p.m];$('#d-uses').textContent=u?'出現在簡冊工法：'+[...u].map(id=>id+' '+S[id].t).join('；'):'簡冊五套工法未使用此材料，選用依個案討論。';$('#d-sys').hidden=!u;
+  const u=usedIn[p.m];$('#d-uses').textContent=u?'出現在簡冊工法：'+[...u].map(id=>id+' '+S[id].t).join('；'):'簡冊五套工法未使用此材料，選用依個案討論。';$('#d-sys').hidden=!u;{const pg=$('#d-page'),sl=(D.matPages||{})[p.m];if(pg){pg.hidden=!sl;if(sl)pg.href='/materials/'+sl+'/'}}
   if(typeof dlg.showModal==='function')dlg.showModal();else dlg.setAttribute('open','')}
 if(dlg){$('#d-close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
   $('#d-sys').addEventListener('click',()=>{const id=[...usedIn[cur.m]][0];dlg.close();goSystem(id)});
@@ -68,6 +68,7 @@ if(dlg){$('#d-close').addEventListener('click',()=>dlg.close());dlg.addEventList
     vis.append(el('span',{class:'no','aria-hidden':'true',text:String(i+1).padStart(2,'0')}),el('h3',{text:z.t}));
     const chips=el('div',{class:'chips'});for(const m of z.p){const p=byModel(m);chips.append(el('button',{class:'chip',type:'button','aria-label':p.m+' '+p.n,onclick:()=>openP(p)},p.m))}
     const foot=el('div',{class:'zfoot'});for(const id of z.sys)foot.append(el('button',{class:'link',type:'button',onclick:()=>goSystem(id)},'看 '+S[id].t.split('・')[1]+' ↓'));
+    if((D.zonePages||{})[z.k])foot.append(el('a',{class:'link',href:'/systems/'+D.zonePages[z.k]+'/'},'完整說明 →'));
     if(z.room)foot.append(el('a',{class:'link',href:'/3d/'},'3D 構造室 →'));
     foot.append(el('a',{class:'link',href:'/contact/?space='+encodeURIComponent(z.t)},'填寫洽詢 →'));
     rail.append(el('article',{class:'zcard'},vis,el('div',{class:'zbody'},el('p',{text:z.lead}),el('p',{class:'zask',text:'先確認：'+z.ask}),chips,foot)))});

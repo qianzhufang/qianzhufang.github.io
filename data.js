@@ -41,6 +41,9 @@ window.QZF={
   {k:"tank",t:"水塔・飲用水",pic:"tank",lead:"與飲用水接觸的部位，材料要另外核對適用規格及衛生證明文件。",ask:"是蓄水池還是水塔？需要哪些證明文件？",sys:[],p:["KS-969"]},
   {k:"cool",t:"屋面降溫",pic:"cool",lead:"輻射製冷塗料需要配合基面、專用底漆與完整塗裝系統規劃，不是單刷一層面漆。",ask:"原有屋面是什麼材料？是否也有防水需求？",sys:[],p:["SG-C100","SG-C100D","SG-B300"]}
  ],
+ /* 有獨立介紹頁的材料與部位（網址由 tools/build_pages.py 產生，兩邊要一致） */
+ matPages:{"KS-929C":"ks-929c","Aquacoat-680":"aquacoat-680","KS-988A":"ks-988a","XS-106F":"xs-106f","CZ-F200":"cz-f200","SG-C100":"sg-c100"},
+ zonePages:{roof:"roof",wall:"wall",bath:"bath",back:"basement",tank:"water-tank"},
  reports:[
   {model:"Aquacoat-680",item:"AQUACOAT 680 聚氨酯抗 UV 防水材",org:"SGS",no:"KV-26-06483",date:"2026.07.27 – 08.19"},
   {model:"Aquacoat-680",item:"AQUACOAT 680 聚氨酯抗 UV 防水材",org:"SGS",no:"KV-26-06484",date:"2026.07.27 – 09.03"},
