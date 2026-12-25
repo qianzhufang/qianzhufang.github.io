@@ -1,0 +1,30 @@
+# 謙築坊
+
+> 謙築坊國際建材位於新竹縣新豐鄉，販售科順防水材料，提供防水系統設計與施工機械租賃；現場施工由謙廣漆藝工程負責。
+
+- 地址：304 新竹縣新豐鄉康樂路一段346號
+- 電話：0960-770-557
+- 營業時間：週一至週五 09:00–18:00
+- 本站不列價格；材料用量與適用部位取自原廠產品說明書。
+
+## 依部位看防水工法
+- [防水工法總覽](https://qianzhufang.github.io/systems/)
+- [屋頂防水](https://qianzhufang.github.io/systems/roof/)
+- [外牆防水](https://qianzhufang.github.io/systems/wall/)
+- [浴室防水](https://qianzhufang.github.io/systems/bath/)
+- [地下室防水](https://qianzhufang.github.io/systems/basement/)
+- [水塔防水](https://qianzhufang.github.io/systems/water-tank/)
+
+## 防水材料
+- [16 款材料一覽表與檢驗報告](https://qianzhufang.github.io/materials/)
+- [KS-929C 單液聚氨酯防水塗料](https://qianzhufang.github.io/materials/ks-929c/)
+- [Aquacoat-680 耐候防水 PU 塗料](https://qianzhufang.github.io/materials/aquacoat-680/)
+- [KS-988A JS 高聚物水泥彈性防水塗料](https://qianzhufang.github.io/materials/ks-988a/)
+- [XS-106F 快速堵漏寶](https://qianzhufang.github.io/materials/xs-106f/)
+- [CZ-F200 強效滲透型固砂寶](https://qianzhufang.github.io/materials/cz-f200/)
+- [SG-C100 輻射製冷塗料](https://qianzhufang.github.io/materials/sg-c100/)
+
+## 其他
+- [完工紀錄](https://qianzhufang.github.io/cases/)
+- [兩家公司的分工](https://qianzhufang.github.io/group/)
+- [聯絡與洽詢單](https://qianzhufang.github.io/contact/)
